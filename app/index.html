@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>TV Root Inspector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="eyebrow">TIZENBREW · DEVICE AUDIT</div>
+      <h1>TV Root Inspector</h1>
+      <p class="sub">Samsung Tizen runtime diagnostics</p>
+    </header>
+    <section class="hero">
+      <div class="hero-icon">⌁</div>
+      <div>
+        <div class="hero-label">Node service privilege</div>
+        <div class="hero-value" id="rootState">Checking service log…</div>
+        <p id="rootNote">The app page cannot read the UID of the separate Node.js service.</p>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><h2>Browser environment</h2><button id="refresh">Refresh</button></div>
+      <div id="rows" class="rows"></div>
+    </section>
+    <section class="panel"><h2>Tizen interfaces</h2><div id="apis" class="rows"></div></section>
+    <section class="panel"><h2>Next diagnostic step</h2><p class="note">Open the TizenBrew service log and find the line beginning <code>[TV Root Inspector]</code>. It reports the Node service UID/GID. UID 0 confirms root for that service process only. A non-zero UID means this module has not obtained root.</p></section>
+    <footer><span class="dot"></span> Read-only checks. No exploit payloads or system changes.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

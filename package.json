@@ -1,0 +1,12 @@
+{
+  "name": "tv-root-inspector",
+  "version": "0.3.0",
+  "description": "Read-only TizenBrew diagnostics for Samsung Tizen TVs",
+  "packageType": "app",
+  "appName": "TV Root Inspector",
+  "appPath": "app/index.html",
+  "serviceFile": "service.js",
+  "keys": ["EXIT", "BACK"],
+  "evaluateScriptOnDocumentStart": false,
+  "license": "MIT"
+}
